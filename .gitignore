@@ -10,3 +10,14 @@ analyse_daten/thumbs/
 analyse_daten/frames/
 node_modules/
 *.mp4
+
+# Folgen: Zwischendateien (Stimmen-Modelle, WAVs, Renders, HyperFrames-Cache)
+folgen/*/tts/voices/
+folgen/*/tts/raw/
+folgen/*/tts/trim/
+folgen/*/tts/sfx/
+folgen/*/tts/*.wav
+folgen/*/video/renders/
+folgen/*/video/.hyperframes/
+*.onnx
+folgen/*/video/assets/audio/*.wav

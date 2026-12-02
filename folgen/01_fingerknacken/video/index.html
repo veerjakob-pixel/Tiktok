@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="de" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      /* Folge 1 – Fingerknacken. Farben, Schriften, Safe Zones: bibel.md */
+      :root { --papier: #F5F0E6; --tinte: #1A1D33; --scan-nacht: #0F1430; --scan-gruen: #B8F135; --koralle: #FF4F2E;
+        --sonnengelb: #FFC83D; --himmel: #7FB2FF; --nebel: #8A8FB0;
+        --safe-top: 250px; --safe-bottom: 1470px; --safe-left: 60px; --safe-right: 890px; --untertitel-grundlinie: 1280px; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: var(--papier); }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="34.6" data-fps="30" data-width="1080" data-height="1920">
+      <div id="hook" class="clip" data-composition-id="hook" data-composition-src="compositions/hook.html" data-start="0.0" data-duration="4.45" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+      <div id="innen" class="clip" data-composition-id="innen" data-composition-src="compositions/innen.html" data-start="4.4" data-duration="6.05" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:2"></div>
+      <div id="zug" class="clip" data-composition-id="zug" data-composition-src="compositions/zug.html" data-start="10.25" data-duration="3.6" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:3"></div>
+      <div id="blase" class="clip" data-composition-id="blase" data-composition-src="compositions/blase.html" data-start="13.85" data-duration="2.9" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:4"></div>
+      <div id="mrt" class="clip" data-composition-id="mrt" data-composition-src="compositions/mrt.html" data-start="16.55" data-duration="3.9" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:5"></div>
+      <div id="streit" class="clip" data-composition-id="streit" data-composition-src="compositions/streit.html" data-start="20.45" data-duration="2.5" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:6"></div>
+      <div id="warten" class="clip" data-composition-id="warten" data-composition-src="compositions/warten.html" data-start="22.95" data-duration="3.0" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:7"></div>
+      <div id="haende" class="clip" data-composition-id="haende" data-composition-src="compositions/haende.html" data-start="25.95" data-duration="3.95" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:8"></div>
+      <div id="ergebnis" class="clip" data-composition-id="ergebnis" data-composition-src="compositions/ergebnis.html" data-start="29.9" data-duration="2.65" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:9"></div>
+      <div id="schluss" class="clip" data-composition-id="schluss" data-composition-src="compositions/schluss.html" data-start="32.4" data-duration="2.2" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:10"></div>
+      <div id="captions" class="clip" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="34.6" data-track-index="3" data-track-kind="captions" data-width="1080" data-height="1920" style="z-index:50"></div>
+      <audio id="mix" class="clip" src="assets/audio/mix.wav" data-start="0" data-duration="34.6" data-track-index="4" data-volume="1"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      tl.set({}, {}, 34.6);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

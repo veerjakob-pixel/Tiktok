@@ -1,0 +1,845 @@
+[
+ {
+  "sid": "s01",
+  "start": 0.15,
+  "end": 0.829,
+  "words": [
+   {
+    "text": "Wenn",
+    "hl": false
+   },
+   {
+    "text": "du",
+    "hl": false
+   },
+   {
+    "text": "knackst,",
+    "hl": false
+   }
+  ],
+  "show": 0.11,
+  "hide": 0.953
+ },
+ {
+  "sid": "s01",
+  "start": 0.993,
+  "end": 1.573,
+  "words": [
+   {
+    "text": "bricht",
+    "hl": false
+   },
+   {
+    "text": "nichts",
+    "hl": true
+   },
+   {
+    "text": "–",
+    "hl": false
+   }
+  ],
+  "show": 0.953,
+  "hide": 1.755
+ },
+ {
+  "sid": "s01",
+  "start": 1.795,
+  "end": 2.383,
+  "words": [
+   {
+    "text": "da",
+    "hl": false
+   },
+   {
+    "text": "entsteht",
+    "hl": false
+   }
+  ],
+  "show": 1.755,
+  "hide": 2.343
+ },
+ {
+  "sid": "s01",
+  "start": 2.383,
+  "end": 3.066,
+  "words": [
+   {
+    "text": "eine",
+    "hl": false
+   },
+   {
+    "text": "Gasblase.",
+    "hl": true
+   }
+  ],
+  "show": 2.343,
+  "hide": 3.18
+ },
+ {
+  "sid": "s02",
+  "start": 3.22,
+  "end": 3.701,
+  "words": [
+   {
+    "text": "Aber",
+    "hl": false
+   },
+   {
+    "text": "was",
+    "hl": false
+   }
+  ],
+  "show": 3.18,
+  "hide": 3.661
+ },
+ {
+  "sid": "s02",
+  "start": 3.701,
+  "end": 4.336,
+  "words": [
+   {
+    "text": "knallt",
+    "hl": true
+   },
+   {
+    "text": "dann?",
+    "hl": false
+   }
+  ],
+  "show": 3.661,
+  "hide": 4.46
+ },
+ {
+  "sid": "s03",
+  "start": 4.5,
+  "end": 5.013,
+  "words": [
+   {
+    "text": "Schau",
+    "hl": false
+   },
+   {
+    "text": "mal",
+    "hl": false
+   }
+  ],
+  "show": 4.46,
+  "hide": 4.973
+ },
+ {
+  "sid": "s03",
+  "start": 5.013,
+  "end": 5.27,
+  "words": [
+   {
+    "text": "rein.",
+    "hl": true
+   }
+  ],
+  "show": 4.973,
+  "hide": 5.72
+ },
+ {
+  "sid": "s04",
+  "start": 5.9,
+  "end": 6.677,
+  "words": [
+   {
+    "text": "Zwei",
+    "hl": false
+   },
+   {
+    "text": "Knochen,",
+    "hl": true
+   }
+  ],
+  "show": 5.86,
+  "hide": 6.794
+ },
+ {
+  "sid": "s04",
+  "start": 6.834,
+  "end": 7.341,
+  "words": [
+   {
+    "text": "dazwischen",
+    "hl": false
+   }
+  ],
+  "show": 6.794,
+  "hide": 7.301
+ },
+ {
+  "sid": "s04",
+  "start": 7.341,
+  "end": 7.902,
+  "words": [
+   {
+    "text": "eine",
+    "hl": false
+   },
+   {
+    "text": "Kapsel",
+    "hl": false
+   }
+  ],
+  "show": 7.301,
+  "hide": 7.862
+ },
+ {
+  "sid": "s04",
+  "start": 7.902,
+  "end": 8.228,
+  "words": [
+   {
+    "text": "voller",
+    "hl": false
+   }
+  ],
+  "show": 7.862,
+  "hide": 8.188
+ },
+ {
+  "sid": "s04",
+  "start": 8.228,
+  "end": 9.106,
+  "words": [
+   {
+    "text": "Gelenkflüssigkeit",
+    "hl": true
+   },
+   {
+    "text": "–",
+    "hl": false
+   }
+  ],
+  "show": 8.188,
+  "hide": 9.303
+ },
+ {
+  "sid": "s04",
+  "start": 9.343,
+  "end": 9.666,
+  "words": [
+   {
+    "text": "wie",
+    "hl": false
+   },
+   {
+    "text": "Öl",
+    "hl": false
+   }
+  ],
+  "show": 9.303,
+  "hide": 9.626
+ },
+ {
+  "sid": "s04",
+  "start": 9.666,
+  "end": 10.252,
+  "words": [
+   {
+    "text": "im",
+    "hl": false
+   },
+   {
+    "text": "Scharnier.",
+    "hl": true
+   }
+  ],
+  "show": 9.626,
+  "hide": 10.41
+ },
+ {
+  "sid": "s05",
+  "start": 10.45,
+  "end": 10.884,
+  "words": [
+   {
+    "text": "Ziehst",
+    "hl": false
+   },
+   {
+    "text": "du",
+    "hl": false
+   }
+  ],
+  "show": 10.41,
+  "hide": 10.844
+ },
+ {
+  "sid": "s05",
+  "start": 10.884,
+  "end": 11.318,
+  "words": [
+   {
+    "text": "am",
+    "hl": false
+   },
+   {
+    "text": "Finger,",
+    "hl": false
+   }
+  ],
+  "show": 10.844,
+  "hide": 11.598
+ },
+ {
+  "sid": "s05",
+  "start": 11.638,
+  "end": 12.079,
+  "words": [
+   {
+    "text": "dehnt",
+    "hl": false
+   },
+   {
+    "text": "sich",
+    "hl": false
+   }
+  ],
+  "show": 11.598,
+  "hide": 12.039
+ },
+ {
+  "sid": "s05",
+  "start": 12.079,
+  "end": 12.566,
+  "words": [
+   {
+    "text": "die",
+    "hl": false
+   },
+   {
+    "text": "Kapsel",
+    "hl": false
+   },
+   {
+    "text": "–",
+    "hl": false
+   }
+  ],
+  "show": 12.039,
+  "hide": 12.654
+ },
+ {
+  "sid": "s05",
+  "start": 12.694,
+  "end": 13.219,
+  "words": [
+   {
+    "text": "und",
+    "hl": false
+   },
+   {
+    "text": "der",
+    "hl": false
+   },
+   {
+    "text": "Druck",
+    "hl": true
+   }
+  ],
+  "show": 12.654,
+  "hide": 13.179
+ },
+ {
+  "sid": "s05",
+  "start": 13.219,
+  "end": 13.665,
+  "words": [
+   {
+    "text": "darin",
+    "hl": false
+   },
+   {
+    "text": "fällt.",
+    "hl": true
+   }
+  ],
+  "show": 13.179,
+  "hide": 13.81
+ },
+ {
+  "sid": "s06",
+  "start": 13.85,
+  "end": 14.479,
+  "words": [
+   {
+    "text": "Gelöstes",
+    "hl": false
+   },
+   {
+    "text": "Gas",
+    "hl": true
+   }
+  ],
+  "show": 13.81,
+  "hide": 14.439
+ },
+ {
+  "sid": "s06",
+  "start": 14.479,
+  "end": 14.817,
+  "words": [
+   {
+    "text": "bildet",
+    "hl": false
+   }
+  ],
+  "show": 14.439,
+  "hide": 14.777
+ },
+ {
+  "sid": "s06",
+  "start": 14.817,
+  "end": 15.437,
+  "words": [
+   {
+    "text": "blitzschnell",
+    "hl": false
+   }
+  ],
+  "show": 14.777,
+  "hide": 15.397
+ },
+ {
+  "sid": "s06",
+  "start": 15.437,
+  "end": 15.972,
+  "words": [
+   {
+    "text": "eine",
+    "hl": false
+   },
+   {
+    "text": "Blase.",
+    "hl": true
+   }
+  ],
+  "show": 15.397,
+  "hide": 16.16
+ },
+ {
+  "sid": "s07a",
+  "start": 16.2,
+  "end": 16.559,
+  "words": [
+   {
+    "text": "Knack!",
+    "hl": true
+   }
+  ],
+  "show": 16.16,
+  "hide": 16.71
+ },
+ {
+  "sid": "s07b",
+  "start": 16.75,
+  "end": 17.258,
+  "words": [
+   {
+    "text": "Forscher",
+    "hl": false
+   }
+  ],
+  "show": 16.71,
+  "hide": 17.218
+ },
+ {
+  "sid": "s07b",
+  "start": 17.258,
+  "end": 17.832,
+  "words": [
+   {
+    "text": "haben",
+    "hl": false
+   },
+   {
+    "text": "das",
+    "hl": false
+   }
+  ],
+  "show": 17.218,
+  "hide": 17.792
+ },
+ {
+  "sid": "s07b",
+  "start": 17.832,
+  "end": 18.947,
+  "words": [
+   {
+    "text": "2015",
+    "hl": true
+   }
+  ],
+  "show": 17.792,
+  "hide": 18.907
+ },
+ {
+  "sid": "s07b",
+  "start": 18.947,
+  "end": 19.808,
+  "words": [
+   {
+    "text": "live",
+    "hl": false
+   },
+   {
+    "text": "im",
+    "hl": false
+   },
+   {
+    "text": "MRT",
+    "hl": false
+   }
+  ],
+  "show": 18.907,
+  "hide": 19.768
+ },
+ {
+  "sid": "s07b",
+  "start": 19.808,
+  "end": 20.261,
+  "words": [
+   {
+    "text": "gefilmt.",
+    "hl": false
+   }
+  ],
+  "show": 19.768,
+  "hide": 20.41
+ },
+ {
+  "sid": "s08",
+  "start": 20.45,
+  "end": 21.164,
+  "words": [
+   {
+    "text": "Welcher",
+    "hl": false
+   },
+   {
+    "text": "Moment",
+    "hl": false
+   }
+  ],
+  "show": 20.41,
+  "hide": 21.124
+ },
+ {
+  "sid": "s08",
+  "start": 21.164,
+  "end": 21.786,
+  "words": [
+   {
+    "text": "genau",
+    "hl": false
+   },
+   {
+    "text": "knallt,",
+    "hl": false
+   }
+  ],
+  "show": 21.124,
+  "hide": 21.746
+ },
+ {
+  "sid": "s08",
+  "start": 21.786,
+  "end": 22.222,
+  "words": [
+   {
+    "text": "ist",
+    "hl": false
+   },
+   {
+    "text": "noch",
+    "hl": false
+   }
+  ],
+  "show": 21.746,
+  "hide": 22.182
+ },
+ {
+  "sid": "s08",
+  "start": 22.222,
+  "end": 22.741,
+  "words": [
+   {
+    "text": "umstritten.",
+    "hl": true
+   }
+  ],
+  "show": 22.182,
+  "hide": 22.91
+ },
+ {
+  "sid": "s09",
+  "start": 22.95,
+  "end": 23.502,
+  "words": [
+   {
+    "text": "Und",
+    "hl": false
+   },
+   {
+    "text": "nochmal",
+    "hl": false
+   }
+  ],
+  "show": 22.91,
+  "hide": 23.462
+ },
+ {
+  "sid": "s09",
+  "start": 23.502,
+  "end": 23.866,
+  "words": [
+   {
+    "text": "knacken?",
+    "hl": false
+   }
+  ],
+  "show": 23.462,
+  "hide": 24.076
+ },
+ {
+  "sid": "s09",
+  "start": 24.116,
+  "end": 24.527,
+  "words": [
+   {
+    "text": "Geht",
+    "hl": false
+   },
+   {
+    "text": "oft",
+    "hl": false
+   }
+  ],
+  "show": 24.076,
+  "hide": 24.487
+ },
+ {
+  "sid": "s09",
+  "start": 24.527,
+  "end": 24.983,
+  "words": [
+   {
+    "text": "erst",
+    "hl": false
+   },
+   {
+    "text": "nach",
+    "hl": false
+   }
+  ],
+  "show": 24.487,
+  "hide": 24.943
+ },
+ {
+  "sid": "s09",
+  "start": 24.983,
+  "end": 25.928,
+  "words": [
+   {
+    "text": "rund",
+    "hl": false
+   },
+   {
+    "text": "20",
+    "hl": true
+   },
+   {
+    "text": "Minuten.",
+    "hl": true
+   }
+  ],
+  "show": 24.943,
+  "hide": 26.378
+ },
+ {
+  "sid": "s10",
+  "start": 26.5,
+  "end": 27.242,
+  "words": [
+   {
+    "text": "Und",
+    "hl": false
+   },
+   {
+    "text": "Arthrose?",
+    "hl": true
+   }
+  ],
+  "show": 26.46,
+  "hide": 27.496
+ },
+ {
+  "sid": "s10",
+  "start": 27.536,
+  "end": 27.963,
+  "words": [
+   {
+    "text": "Ein",
+    "hl": false
+   },
+   {
+    "text": "Arzt",
+    "hl": false
+   }
+  ],
+  "show": 27.496,
+  "hide": 27.923
+ },
+ {
+  "sid": "s10",
+  "start": 27.963,
+  "end": 28.336,
+  "words": [
+   {
+    "text": "knackte",
+    "hl": false
+   }
+  ],
+  "show": 27.923,
+  "hide": 28.296
+ },
+ {
+  "sid": "s10",
+  "start": 28.336,
+  "end": 28.991,
+  "words": [
+   {
+    "text": "50",
+    "hl": true
+   },
+   {
+    "text": "Jahre",
+    "hl": true
+   }
+  ],
+  "show": 28.296,
+  "hide": 28.951
+ },
+ {
+  "sid": "s10",
+  "start": 28.991,
+  "end": 29.228,
+  "words": [
+   {
+    "text": "lang",
+    "hl": false
+   }
+  ],
+  "show": 28.951,
+  "hide": 29.188
+ },
+ {
+  "sid": "s10",
+  "start": 29.228,
+  "end": 29.701,
+  "words": [
+   {
+    "text": "nur",
+    "hl": false
+   },
+   {
+    "text": "links.",
+    "hl": true
+   }
+  ],
+  "show": 29.188,
+  "hide": 29.86
+ },
+ {
+  "sid": "s11",
+  "start": 29.9,
+  "end": 30.503,
+  "words": [
+   {
+    "text": "Ergebnis:",
+    "hl": false
+   }
+  ],
+  "show": 29.86,
+  "hide": 30.671
+ },
+ {
+  "sid": "s11",
+  "start": 30.711,
+  "end": 31.46,
+  "words": [
+   {
+    "text": "keine",
+    "hl": true
+   },
+   {
+    "text": "Arthrose",
+    "hl": false
+   },
+   {
+    "text": "–",
+    "hl": false
+   }
+  ],
+  "show": 30.671,
+  "hide": 31.715
+ },
+ {
+  "sid": "s11",
+  "start": 31.755,
+  "end": 32.405,
+  "words": [
+   {
+    "text": "in",
+    "hl": false
+   },
+   {
+    "text": "keiner",
+    "hl": false
+   },
+   {
+    "text": "Hand.",
+    "hl": true
+   }
+  ],
+  "show": 31.715,
+  "hide": 32.56
+ },
+ {
+  "sid": "s12",
+  "start": 32.6,
+  "end": 33.088,
+  "words": [
+   {
+    "text": "Es",
+    "hl": false
+   },
+   {
+    "text": "bricht",
+    "hl": false
+   }
+  ],
+  "show": 32.56,
+  "hide": 33.048
+ },
+ {
+  "sid": "s12",
+  "start": 33.088,
+  "end": 33.669,
+  "words": [
+   {
+    "text": "eben",
+    "hl": false
+   },
+   {
+    "text": "nichts.",
+    "hl": true
+   }
+  ],
+  "show": 33.048,
+  "hide": 34.119
+ }
+]

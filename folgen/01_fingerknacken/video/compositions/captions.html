@@ -1,0 +1,77 @@
+<template>
+  <style>
+    @font-face { font-family: "Bricolage"; src: url("assets/fonts/BricolageGrotesque-800.ttf"); font-weight: 800; }
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    /* Untertitel (bibel.md 7.4): Bricolage 800, 84 px, weiss, 10 px Tinte-Kontur, Grundlinie ~y 1280, max. 830 px breit, x 60–890 */
+    .cap { position: absolute; left: 60px; width: 830px; top: 1196px; height: 110px; display: flex; align-items: center; justify-content: center; opacity: 0; overflow: visible; }
+    .cap-in { font-family: "Bricolage", sans-serif; font-weight: 800; line-height: 1; white-space: nowrap; text-align: center; color: #FFFFFF;
+      -webkit-text-stroke: 20px #1A1D33; paint-order: stroke fill; text-shadow: 0 6px 0 rgba(26,29,51,0.35); letter-spacing: 0.03em; word-spacing: 0.1em; }
+    .cap-in .hl { color: #FFC83D; }
+  </style>
+  <div id="root" data-composition-id="captions" data-width="1080" data-height="1920" data-layout-allow-caption-zone>
+    <div id="cap-00" class="cap" style="font-size:84px" data-show="0.11" data-hide="0.953"><div class="cap-in"><span class="w">Wenn</span> <span class="w">du</span> <span class="w">knackst,</span></div></div>
+    <div id="cap-01" class="cap" style="font-size:84px" data-show="0.953" data-hide="1.755"><div class="cap-in"><span class="w">bricht</span> <span class="w hl">nichts</span> <span class="w">–</span></div></div>
+    <div id="cap-02" class="cap" style="font-size:84px" data-show="1.755" data-hide="2.343"><div class="cap-in"><span class="w">da</span> <span class="w">entsteht</span></div></div>
+    <div id="cap-03" class="cap" style="font-size:84px" data-show="2.343" data-hide="3.18"><div class="cap-in"><span class="w">eine</span> <span class="w hl">Gasblase.</span></div></div>
+    <div id="cap-04" class="cap" style="font-size:84px" data-show="3.18" data-hide="3.661"><div class="cap-in"><span class="w">Aber</span> <span class="w">was</span></div></div>
+    <div id="cap-05" class="cap" style="font-size:84px" data-show="3.661" data-hide="4.46"><div class="cap-in"><span class="w hl">knallt</span> <span class="w">dann?</span></div></div>
+    <div id="cap-06" class="cap" style="font-size:84px" data-show="4.46" data-hide="4.973"><div class="cap-in"><span class="w">Schau</span> <span class="w">mal</span></div></div>
+    <div id="cap-07" class="cap" style="font-size:84px" data-show="4.973" data-hide="5.72"><div class="cap-in"><span class="w hl">rein.</span></div></div>
+    <div id="cap-08" class="cap" style="font-size:84px" data-show="5.86" data-hide="6.794"><div class="cap-in"><span class="w">Zwei</span> <span class="w hl">Knochen,</span></div></div>
+    <div id="cap-09" class="cap" style="font-size:84px" data-show="6.794" data-hide="7.301"><div class="cap-in"><span class="w">dazwischen</span></div></div>
+    <div id="cap-10" class="cap" style="font-size:84px" data-show="7.301" data-hide="7.862"><div class="cap-in"><span class="w">eine</span> <span class="w">Kapsel</span></div></div>
+    <div id="cap-11" class="cap" style="font-size:84px" data-show="7.862" data-hide="8.188"><div class="cap-in"><span class="w">voller</span></div></div>
+    <div id="cap-12" class="cap" style="font-size:78px" data-show="8.188" data-hide="9.303"><div class="cap-in"><span class="w hl">Gelenkflüssigkeit</span> <span class="w">–</span></div></div>
+    <div id="cap-13" class="cap" style="font-size:84px" data-show="9.303" data-hide="9.626"><div class="cap-in"><span class="w">wie</span> <span class="w">Öl</span></div></div>
+    <div id="cap-14" class="cap" style="font-size:84px" data-show="9.626" data-hide="10.41"><div class="cap-in"><span class="w">im</span> <span class="w hl">Scharnier.</span></div></div>
+    <div id="cap-15" class="cap" style="font-size:84px" data-show="10.41" data-hide="10.844"><div class="cap-in"><span class="w">Ziehst</span> <span class="w">du</span></div></div>
+    <div id="cap-16" class="cap" style="font-size:84px" data-show="10.844" data-hide="11.598"><div class="cap-in"><span class="w">am</span> <span class="w">Finger,</span></div></div>
+    <div id="cap-17" class="cap" style="font-size:84px" data-show="11.598" data-hide="12.039"><div class="cap-in"><span class="w">dehnt</span> <span class="w">sich</span></div></div>
+    <div id="cap-18" class="cap" style="font-size:84px" data-show="12.039" data-hide="12.654"><div class="cap-in"><span class="w">die</span> <span class="w">Kapsel</span> <span class="w">–</span></div></div>
+    <div id="cap-19" class="cap" style="font-size:84px" data-show="12.654" data-hide="13.179"><div class="cap-in"><span class="w">und</span> <span class="w">der</span> <span class="w hl">Druck</span></div></div>
+    <div id="cap-20" class="cap" style="font-size:84px" data-show="13.179" data-hide="13.81"><div class="cap-in"><span class="w">darin</span> <span class="w hl">fällt.</span></div></div>
+    <div id="cap-21" class="cap" style="font-size:84px" data-show="13.81" data-hide="14.439"><div class="cap-in"><span class="w">Gelöstes</span> <span class="w hl">Gas</span></div></div>
+    <div id="cap-22" class="cap" style="font-size:84px" data-show="14.439" data-hide="14.777"><div class="cap-in"><span class="w">bildet</span></div></div>
+    <div id="cap-23" class="cap" style="font-size:84px" data-show="14.777" data-hide="15.397"><div class="cap-in"><span class="w">blitzschnell</span></div></div>
+    <div id="cap-24" class="cap" style="font-size:84px" data-show="15.397" data-hide="16.16"><div class="cap-in"><span class="w">eine</span> <span class="w hl">Blase.</span></div></div>
+    <div id="cap-25" class="cap" style="font-size:84px" data-show="16.16" data-hide="16.71"><div class="cap-in"><span class="w hl">Knack!</span></div></div>
+    <div id="cap-26" class="cap" style="font-size:84px" data-show="16.71" data-hide="17.218"><div class="cap-in"><span class="w">Forscher</span></div></div>
+    <div id="cap-27" class="cap" style="font-size:84px" data-show="17.218" data-hide="17.792"><div class="cap-in"><span class="w">haben</span> <span class="w">das</span></div></div>
+    <div id="cap-28" class="cap" style="font-size:84px" data-show="17.792" data-hide="18.907"><div class="cap-in"><span class="w hl">2015</span></div></div>
+    <div id="cap-29" class="cap" style="font-size:84px" data-show="18.907" data-hide="19.768"><div class="cap-in"><span class="w">live</span> <span class="w">im</span> <span class="w">MRT</span></div></div>
+    <div id="cap-30" class="cap" style="font-size:84px" data-show="19.768" data-hide="20.41"><div class="cap-in"><span class="w">gefilmt.</span></div></div>
+    <div id="cap-31" class="cap" style="font-size:84px" data-show="20.41" data-hide="21.124"><div class="cap-in"><span class="w">Welcher</span> <span class="w">Moment</span></div></div>
+    <div id="cap-32" class="cap" style="font-size:84px" data-show="21.124" data-hide="21.746"><div class="cap-in"><span class="w">genau</span> <span class="w">knallt,</span></div></div>
+    <div id="cap-33" class="cap" style="font-size:84px" data-show="21.746" data-hide="22.182"><div class="cap-in"><span class="w">ist</span> <span class="w">noch</span></div></div>
+    <div id="cap-34" class="cap" style="font-size:84px" data-show="22.182" data-hide="22.91"><div class="cap-in"><span class="w hl">umstritten.</span></div></div>
+    <div id="cap-35" class="cap" style="font-size:84px" data-show="22.91" data-hide="23.462"><div class="cap-in"><span class="w">Und</span> <span class="w">nochmal</span></div></div>
+    <div id="cap-36" class="cap" style="font-size:84px" data-show="23.462" data-hide="24.076"><div class="cap-in"><span class="w">knacken?</span></div></div>
+    <div id="cap-37" class="cap" style="font-size:84px" data-show="24.076" data-hide="24.487"><div class="cap-in"><span class="w">Geht</span> <span class="w">oft</span></div></div>
+    <div id="cap-38" class="cap" style="font-size:84px" data-show="24.487" data-hide="24.943"><div class="cap-in"><span class="w">erst</span> <span class="w">nach</span></div></div>
+    <div id="cap-39" class="cap" style="font-size:84px" data-show="24.943" data-hide="26.378"><div class="cap-in"><span class="w">rund</span> <span class="w hl">20</span> <span class="w hl">Minuten.</span></div></div>
+    <div id="cap-40" class="cap" style="font-size:84px" data-show="26.46" data-hide="27.496"><div class="cap-in"><span class="w">Und</span> <span class="w hl">Arthrose?</span></div></div>
+    <div id="cap-41" class="cap" style="font-size:84px" data-show="27.496" data-hide="27.923"><div class="cap-in"><span class="w">Ein</span> <span class="w">Arzt</span></div></div>
+    <div id="cap-42" class="cap" style="font-size:84px" data-show="27.923" data-hide="28.296"><div class="cap-in"><span class="w">knackte</span></div></div>
+    <div id="cap-43" class="cap" style="font-size:84px" data-show="28.296" data-hide="28.951"><div class="cap-in"><span class="w hl">50</span> <span class="w hl">Jahre</span></div></div>
+    <div id="cap-44" class="cap" style="font-size:84px" data-show="28.951" data-hide="29.188"><div class="cap-in"><span class="w">lang</span></div></div>
+    <div id="cap-45" class="cap" style="font-size:84px" data-show="29.188" data-hide="29.86"><div class="cap-in"><span class="w">nur</span> <span class="w hl">links.</span></div></div>
+    <div id="cap-46" class="cap" style="font-size:84px" data-show="29.86" data-hide="30.671"><div class="cap-in"><span class="w">Ergebnis:</span></div></div>
+    <div id="cap-47" class="cap" style="font-size:84px" data-show="30.671" data-hide="31.715"><div class="cap-in"><span class="w hl">keine</span> <span class="w">Arthrose</span> <span class="w">–</span></div></div>
+    <div id="cap-48" class="cap" style="font-size:84px" data-show="31.715" data-hide="32.56"><div class="cap-in"><span class="w">in</span> <span class="w">keiner</span> <span class="w hl">Hand.</span></div></div>
+    <div id="cap-49" class="cap" style="font-size:84px" data-show="32.56" data-hide="33.048"><div class="cap-in"><span class="w">Es</span> <span class="w">bricht</span></div></div>
+    <div id="cap-50" class="cap" style="font-size:84px" data-show="33.048" data-hide="34.119"><div class="cap-in"><span class="w">eben</span> <span class="w hl">nichts.</span></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    document.querySelectorAll("#root .cap").forEach((el) => {
+      const show = parseFloat(el.dataset.show), hide = parseFloat(el.dataset.hide);
+      const inner = el.querySelector(".cap-in");
+      tl.set(el, { opacity: 1, visibility: "visible" }, show);
+      // Pop: 85 % -> 100 % in 4 Frames
+      tl.fromTo(inner, { scale: 0.85 }, { scale: 1, duration: 4 / 30, ease: "power2.out" }, show);
+      tl.set(el, { opacity: 0, visibility: "hidden" }, hide);
+    });
+    tl.set({}, {}, 34.6);
+    window.__timelines["captions"] = tl;
+  </script>
+</template>

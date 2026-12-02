@@ -1,0 +1,27 @@
+<template>
+  <style>
+    @font-face { font-family: "Bricolage"; src: url("assets/fonts/BricolageGrotesque-800.ttf"); font-weight: 800; }
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    /* Untertitel (bibel.md 7.4): Bricolage 800, 84 px, weiss, 10 px Tinte-Kontur, Grundlinie ~y 1280, max. 830 px breit, x 60–890 */
+    .cap { position: absolute; left: 60px; width: 830px; top: 1196px; height: 110px; display: flex; align-items: center; justify-content: center; opacity: 0; overflow: visible; }
+    .cap-in { font-family: "Bricolage", sans-serif; font-weight: 800; line-height: 1; white-space: nowrap; text-align: center; color: #FFFFFF;
+      -webkit-text-stroke: 20px #1A1D33; paint-order: stroke fill; text-shadow: 0 6px 0 rgba(26,29,51,0.35); letter-spacing: 0.03em; word-spacing: 0.1em; }
+    .cap-in .hl { color: #FFC83D; }
+  </style>
+  <div id="root" data-composition-id="captions" data-width="1080" data-height="1920" data-layout-allow-caption-zone>
+<!--CAPS-->
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    document.querySelectorAll("#root .cap").forEach((el) => {
+      const show = parseFloat(el.dataset.show), hide = parseFloat(el.dataset.hide);
+      const inner = el.querySelector(".cap-in");
+      tl.set(el, { opacity: 1, visibility: "visible" }, show);
+      // Pop: 85 % -> 100 % in 4 Frames
+      tl.fromTo(inner, { scale: 0.85 }, { scale: 1, duration: 4 / 30, ease: "power2.out" }, show);
+      tl.set(el, { opacity: 0, visibility: "hidden" }, hide);
+    });
+    tl.set({}, {}, 34.6);
+    window.__timelines["captions"] = tl;
+  </script>
+</template>

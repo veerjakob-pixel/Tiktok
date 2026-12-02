@@ -1,0 +1,13 @@
+s01|Wenn du knackst, bricht nichts – da entsteht eine Gasblase.
+s02|Aber was knallt dann?
+s03|Schau mal rein.
+s04|Zwei Knochen, dazwischen eine Kapsel voller Gelenkflüssigkeit – wie Öl im Scharnier.
+s05|Ziehst du am Finger, dehnt sich die Kapsel – und der Druck darin fällt.
+s06|Gelöstes Gas bildet blitzschnell eine Blase.
+s07a|Knack!
+s07b|Forscher haben das zweitausendfünfzehn live im Em Er Te gefilmt.
+s08|Welcher Moment genau knallt, ist noch umstritten.
+s09|Und nochmal knacken? Geht oft erst nach rund zwanzig Minuten.
+s10|Und Arthrose? Ein Arzt knackte fünfzig Jahre lang nur links.
+s11|Ergebnis: keine Arthrose – in keiner Hand.
+s12|Es bricht eben nichts.

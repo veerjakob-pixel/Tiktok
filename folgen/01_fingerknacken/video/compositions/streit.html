@@ -1,0 +1,48 @@
+<template>
+  <style>
+@font-face { font-family: "Bricolage"; src: url("assets/fonts/BricolageGrotesque-800.ttf"); font-weight: 800; }
+@font-face { font-family: "JBMono"; src: url("assets/fonts/JetBrainsMono-700.ttf"); font-weight: 700; }
+@font-face { font-family: "InterSB"; src: url("assets/fonts/Inter-600.ttf"); font-weight: 600; }
+
+#root { position: absolute; inset: 0; overflow: hidden; }
+.full { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.paper { background: #F5F0E6; }
+.night { background: #0F1430; }
+svg { position: absolute; left: 0; top: 0; overflow: visible; }
+.mono { font-family: "JBMono", monospace; font-weight: 700; }
+.bric { font-family: "Bricolage", sans-serif; font-weight: 800; }
+.glow { filter: drop-shadow(0 0 9px rgba(184,241,53,0.55)); }
+.scanbar { position: absolute; left: 0; top: -14px; width: 1080px; height: 14px; background: #B8F135;
+  box-shadow: 0 0 24px 8px rgba(184,241,53,0.65), 0 0 70px 18px rgba(184,241,53,0.3); }
+</style>
+  <div id="root" data-composition-id="streit" data-width="1080" data-height="1920">
+
+    <div class="full night"></div>
+    <svg width="1080" height="1920" viewBox="0 0 1080 1920">
+      <g class="glow"><path d="M190,470 L190,622 Q250,600 310,622 L310,470" fill="none" stroke="#B8F135" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M188,920 L188,790 Q250,762 312,790 L312,920" fill="none" stroke="#B8F135" stroke-width="5" stroke-linejoin="round"/><path d="M640,470 L640,622 Q700,600 760,622 L760,470" fill="none" stroke="#B8F135" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M638,920 L638,790 Q700,762 762,790 L762,920" fill="none" stroke="#B8F135" stroke-width="5" stroke-linejoin="round"/></g>
+      <circle id="streit-b1" cx="250" cy="700" r="60" fill="#FF4F2E" opacity="0"/>
+      <g transform="translate(700,700)"><g id="streit-b2" opacity="0">
+        <circle r="58" fill="#FF4F2E"/></g></g>
+      <g id="streit-l1" opacity="0"><text x="250" y="990" text-anchor="middle" class="mono" font-size="36" fill="#FFFFFF">ENTSTEHEN</text></g>
+      <g id="streit-l2" opacity="0"><text x="700" y="990" text-anchor="middle" class="mono" font-size="36" fill="#FFFFFF">ZERFALLEN</text></g>
+      <text id="streit-q" x="475" y="780" text-anchor="middle" class="bric" font-size="230" fill="#FFFFFF" opacity="0">?</text>
+    </svg>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    
+    tl.fromTo("#streit-b1", {opacity: 1, scale: 0, transformOrigin: "50% 50%"}, {scale: 1.05, duration: 0.35, ease: "back.out(1.2)"}, 0.05);
+    tl.to("#streit-b1", {scale: 1, duration: 0.15}, 0.4);
+    tl.fromTo("#streit-l1", {opacity: 0, x: -14}, {opacity: 1, x: 0, duration: 0.3, ease: "power3.out"}, 0.2);
+    tl.fromTo("#streit-b2", {opacity: 1, scaleY: 1.1, scaleX: 0.95, transformOrigin: "50% 50%"}, {scaleY: 0.6, scaleX: 1.15, duration: 0.3, ease: "power2.in", yoyo: true, repeat: 3}, 0.35);
+    tl.fromTo("#streit-l2", {opacity: 0, x: -14}, {opacity: 1, x: 0, duration: 0.3, ease: "power3.out"}, 0.5);
+    tl.fromTo("#streit-q", {opacity: 0, scale: 0.4, rotation: 0, transformOrigin: "50% 75%"}, {opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.2)"}, 0.75);
+    tl.fromTo("#streit-q", {rotation: -12}, {rotation: 12, duration: 0.35, ease: "sine.inOut", yoyo: true, repeat: 4}, 0.8);
+    tl.fromTo("#streit-b1", {x: 0}, {x: 6, duration: 0.2, yoyo: true, repeat: 5, ease: "sine.inOut"}, 0.9);
+
+    tl.set({}, {}, 2.5);
+    window.__timelines["streit"] = tl;
+  </script>
+</template>

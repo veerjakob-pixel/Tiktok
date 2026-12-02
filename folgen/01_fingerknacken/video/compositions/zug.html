@@ -1,0 +1,69 @@
+<template>
+  <style>
+@font-face { font-family: "Bricolage"; src: url("assets/fonts/BricolageGrotesque-800.ttf"); font-weight: 800; }
+@font-face { font-family: "JBMono"; src: url("assets/fonts/JetBrainsMono-700.ttf"); font-weight: 700; }
+@font-face { font-family: "InterSB"; src: url("assets/fonts/Inter-600.ttf"); font-weight: 600; }
+
+#root { position: absolute; inset: 0; overflow: hidden; }
+.full { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.paper { background: #F5F0E6; }
+.night { background: #0F1430; }
+svg { position: absolute; left: 0; top: 0; overflow: visible; }
+.mono { font-family: "JBMono", monospace; font-weight: 700; }
+.bric { font-family: "Bricolage", sans-serif; font-weight: 800; }
+.glow { filter: drop-shadow(0 0 9px rgba(184,241,53,0.55)); }
+.scanbar { position: absolute; left: 0; top: -14px; width: 1080px; height: 14px; background: #B8F135;
+  box-shadow: 0 0 24px 8px rgba(184,241,53,0.65), 0 0 70px 18px rgba(184,241,53,0.3); }
+</style>
+  <div id="root" data-composition-id="zug" data-width="1080" data-height="1920">
+
+    <div id="zug-wrap" class="full night">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920">
+        <g transform="translate(420,790) scale(0.9)"><g id="zug-jt" class="glow">
+      <path id="zug-caps" d="M-120,-70 Q-120,-150 -40,-150 L40,-150 Q120,-150 120,-70 L120,70 Q120,150 40,150 L-40,150 Q-120,150 -120,70 Z" fill="#7FB2FF" fill-opacity="0.8" stroke="#B8F135" stroke-width="5" pathLength="1" />
+      <g id="zug-up"><path d="M-75,-340 Q-75,-360 -55,-360 L55,-360 Q75,-360 75,-340 L75,-80 Q84,-44 62,-38 Q0,-64 -62,-38 Q-84,-44 -75,-80 Z" fill="#0F1430" stroke="#B8F135" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M-42,-330 L-42,-110 M42,-330 L42,-110" stroke="#B8F135" stroke-width="3" stroke-opacity="0.45" fill="none"/></g>
+      <g id="zug-low"><path d="M-80,250 L-80,70 C-80,8 -45,-12 0,-12 C45,-12 80,8 80,70 L80,250 Z" fill="#0F1430" stroke="#B8F135" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M-46,240 L-46,80 M46,240 L46,80" stroke="#B8F135" stroke-width="3" stroke-opacity="0.45" fill="none"/></g>
+    </g></g>
+        <g id="zug-a1" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+      <path class="ar-l" d="M420,450 L420,300" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1"/>
+      <path class="ar-h" d="M434.4,326.3 L420,300 L405.6,326.3" opacity="0"/></g>
+        <g id="zug-a2" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+      <path class="ar-l" d="M420,1040 L420,1150" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1"/>
+      <path class="ar-h" d="M405.6,1123.7 L420,1150 L434.4,1123.7" opacity="0"/></g>
+        <g transform="translate(790,700)"><g id="zug-gauge" opacity="0">
+          <circle r="88" fill="#0F1430" stroke="#FFFFFF" stroke-width="8"/>
+          <g stroke="#FFFFFF" stroke-width="5" stroke-linecap="round">
+            <line x1="0" y1="-70" x2="0" y2="-56"/><line x1="49" y1="-49" x2="40" y2="-40"/><line x1="70" y1="0" x2="56" y2="0"/>
+            <line x1="-49" y1="-49" x2="-40" y2="-40"/><line x1="-70" y1="0" x2="-56" y2="0"/><line x1="49" y1="49" x2="40" y2="40"/><line x1="-49" y1="49" x2="-40" y2="40"/></g>
+          <g id="zug-needle"><circle r="62" fill="none" stroke="none"/><line x1="0" y1="0" x2="0" y2="-62" stroke="#B8F135" stroke-width="9" stroke-linecap="round"/></g>
+          <circle r="11" fill="#B8F135"/>
+        </g></g>
+        <text id="zug-druck" x="790" y="860" text-anchor="middle" class="mono" font-size="44" fill="#FFC83D" opacity="0">DRUCK ↓</text>
+      </svg>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    
+    tl.fromTo("#zug-wrap", {x: 1080}, {x: 0, duration: 0.2, ease: "power2.out"}, 0.0);
+    tl.fromTo("#zug-a1 .ar-l", {strokeDashoffset: 1}, {strokeDashoffset: 0, duration: 0.25, ease: "power2.out"}, 0.35);
+    tl.fromTo("#zug-a1 .ar-h", {opacity: 0}, {opacity: 1, duration: 0.05}, 0.35+0.25-0.05);
+    tl.fromTo("#zug-a2 .ar-l", {strokeDashoffset: 1}, {strokeDashoffset: 0, duration: 0.25, ease: "power2.out"}, 0.4);
+    tl.fromTo("#zug-a2 .ar-h", {opacity: 0}, {opacity: 1, duration: 0.05}, 0.4+0.25-0.05);
+    tl.fromTo(["#zug-a1", "#zug-a2"], {opacity: 1}, {opacity: 0.35, duration: 0.3}, 2.1);
+    // Knochen auseinander, Kapsel dehnt sich (scale-y 1 -> 1,3)
+    tl.fromTo("#zug-up", {y: 0}, {y: -60, duration: 1.3, ease: "power2.inOut"}, 0.45);
+    tl.fromTo("#zug-low", {y: 0}, {y: 30, duration: 1.3, ease: "power2.inOut"}, 0.45);
+    tl.fromTo("#zug-caps", {scaleY: 1, transformOrigin: "50% 50%"}, {scaleY: 1.3, duration: 1.4, ease: "power2.inOut"}, 0.55);
+    // 12,6 s Druck-Anzeige, Nadel kippt nach unten
+    tl.fromTo("#zug-gauge", {opacity: 0, scale: 0.5, transformOrigin: "50% 50%"}, {opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.2)"}, 2.3);
+    tl.fromTo("#zug-needle", {rotation: 35, transformOrigin: "50% 50%"}, {rotation: 205, duration: 0.6, ease: "power2.inOut"}, 2.6);
+    tl.fromTo("#zug-druck", {opacity: 0, y: -16}, {opacity: 1, y: 0, duration: 0.25, ease: "power3.out"}, 2.75);
+    tl.fromTo("#zug-druck", {y: 0}, {y: 10, duration: 0.2, ease: "sine.inOut", yoyo: true, repeat: 1}, 3.05);
+
+    tl.set({}, {}, 3.6);
+    window.__timelines["zug"] = tl;
+  </script>
+</template>

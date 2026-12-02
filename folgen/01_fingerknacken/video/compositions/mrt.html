@@ -1,0 +1,60 @@
+<template>
+  <style>
+@font-face { font-family: "Bricolage"; src: url("assets/fonts/BricolageGrotesque-800.ttf"); font-weight: 800; }
+@font-face { font-family: "JBMono"; src: url("assets/fonts/JetBrainsMono-700.ttf"); font-weight: 700; }
+@font-face { font-family: "InterSB"; src: url("assets/fonts/Inter-600.ttf"); font-weight: 600; }
+
+#root { position: absolute; inset: 0; overflow: hidden; }
+.full { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.paper { background: #F5F0E6; }
+.night { background: #0F1430; }
+svg { position: absolute; left: 0; top: 0; overflow: visible; }
+.mono { font-family: "JBMono", monospace; font-weight: 700; }
+.bric { font-family: "Bricolage", sans-serif; font-weight: 800; }
+.glow { filter: drop-shadow(0 0 9px rgba(184,241,53,0.55)); }
+.scanbar { position: absolute; left: 0; top: -14px; width: 1080px; height: 14px; background: #B8F135;
+  box-shadow: 0 0 24px 8px rgba(184,241,53,0.65), 0 0 70px 18px rgba(184,241,53,0.3); }
+</style>
+  <div id="root" data-composition-id="mrt" data-width="1080" data-height="1920">
+
+    <div id="mrt-wrap" class="full night">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920">
+        <g id="mrt-cam">
+        <g id="mrt-ring" class="glow">
+          <rect x="120" y="585" width="710" height="40" rx="12" fill="#0F1430" stroke="#B8F135" stroke-width="5"/>
+          <path d="M475,365 A195,195 0 1 1 474.9,365 Z M475,450 A110,110 0 1 0 475.1,450 Z" fill="#0F1430" fill-rule="evenodd" stroke="#B8F135" stroke-width="6" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1"/>
+          <g id="mrt-sweep"><path d="M475,412 A148,148 0 0 1 623,560" fill="none" stroke="#B8F135" stroke-width="8" stroke-linecap="round" stroke-dasharray="4 18"/></g>
+        </g>
+        <text id="mrt-year" x="475" y="880" text-anchor="middle" class="mono" font-size="120" fill="#FFC83D" opacity="0">2000</text>
+        <g id="mrt-strip" opacity="0"><rect x="120" y="925" width="710" height="220" fill="none" stroke="#FFFFFF" stroke-width="5" rx="8"/><rect x="135" y="934" width="22" height="12" rx="3" fill="#FFFFFF" opacity="0.6"/><rect x="135" y="1124" width="22" height="12" rx="3" fill="#FFFFFF" opacity="0.6"/><rect x="183" y="934" width="22" height="12" rx="3" fill="#FFFFFF" opacity="0.6"/><rect x="183" y="1124" width="22" height="12" rx="3" fill="#FFFFFF" opacity="0.6"/><rect x="231" y="934" width="22" height="12" rx="3" fill="#FFFFFF" opacity="0.6"/><rect x="231" y="1124" width="22" height="12" rx="3" fill="#FFFFFF" opacity="0.6"/><rect x="279" y="934" width="22" height="12" rx="3" fill="#FFFFFF" opacity="0.6"/><rect x="279" y="1124" width="22" height="12" rx="3" fill="#FFFFFF" opacity="0.6"/><rect x="327" y="934" width="22" height="12" rx="3" fill="#FFFFFF" opacity="0.6"/><rect x="327" y="1124" width="22" height="12" rx="3" fill="#FFFFFF" opacity="0.6"/><rect x="375" y="934" width="22" height="12" rx="3" fill="#FFFFFF" opacity="0.6"/><rect x="375" y="1124" width="22" height="12" rx="3" fill="#FFFFFF" opacity="0.6"/><rect x="423" y="934" width="22" height="12" rx="3" fill="#FFFFFF" opacity="0.6"/><rect x="423" y="1124" width="22" height="12" rx="3" fill="#FFFFFF" opacity="0.6"/><rect x="471" y="934" width="22" height="12" rx="3" fill="#FFFFFF" opacity="0.6"/><rect x="471" y="1124" width="22" height="12" rx="3" fill="#FFFFFF" opacity="0.6"/><rect x="519" y="934" width="22" height="12" rx="3" fill="#FFFFFF" opacity="0.6"/><rect x="519" y="1124" width="22" height="12" rx="3" fill="#FFFFFF" opacity="0.6"/><rect x="567" y="934" width="22" height="12" rx="3" fill="#FFFFFF" opacity="0.6"/><rect x="567" y="1124" width="22" height="12" rx="3" fill="#FFFFFF" opacity="0.6"/><rect x="615" y="934" width="22" height="12" rx="3" fill="#FFFFFF" opacity="0.6"/><rect x="615" y="1124" width="22" height="12" rx="3" fill="#FFFFFF" opacity="0.6"/><rect x="663" y="934" width="22" height="12" rx="3" fill="#FFFFFF" opacity="0.6"/><rect x="663" y="1124" width="22" height="12" rx="3" fill="#FFFFFF" opacity="0.6"/><rect x="711" y="934" width="22" height="12" rx="3" fill="#FFFFFF" opacity="0.6"/><rect x="711" y="1124" width="22" height="12" rx="3" fill="#FFFFFF" opacity="0.6"/><rect x="759" y="934" width="22" height="12" rx="3" fill="#FFFFFF" opacity="0.6"/><rect x="759" y="1124" width="22" height="12" rx="3" fill="#FFFFFF" opacity="0.6"/><rect x="807" y="934" width="22" height="12" rx="3" fill="#FFFFFF" opacity="0.6"/><rect x="807" y="1124" width="22" height="12" rx="3" fill="#FFFFFF" opacity="0.6"/></g>
+        <g id="mrt-f0" opacity="0"><rect x="145" y="955" width="210" height="160" fill="#0F1430" stroke="#FFFFFF" stroke-width="4"/><g class="glow"><path d="M205,955 L205,1007 Q250,995 295,1007 L295,955" fill="none" stroke="#B8F135" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M202,1115 L202,1069 Q250,1047 298,1069 L298,1115" fill="none" stroke="#B8F135" stroke-width="5" stroke-linejoin="round"/></g></g><g id="mrt-f1" opacity="0"><rect x="370" y="955" width="210" height="160" fill="#0F1430" stroke="#FFFFFF" stroke-width="4"/><g class="glow"><path d="M430,955 L430,1007 Q475,995 520,1007 L520,955" fill="none" stroke="#B8F135" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M427,1115 L427,1069 Q475,1047 523,1069 L523,1115" fill="none" stroke="#B8F135" stroke-width="5" stroke-linejoin="round"/><circle cx="475" cy="1035" r="30" fill="#FF4F2E"/></g></g><g id="mrt-f2" opacity="0"><rect x="595" y="955" width="210" height="160" fill="#0F1430" stroke="#FFFFFF" stroke-width="4"/><g class="glow"><path d="M655,955 L655,1007 Q700,995 745,1007 L745,955" fill="none" stroke="#B8F135" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M652,1115 L652,1069 Q700,1047 748,1069 L748,1115" fill="none" stroke="#B8F135" stroke-width="5" stroke-linejoin="round"/><circle cx="700" cy="1035" r="24" fill="#FF4F2E"/></g></g>
+        </g>
+      </svg>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    
+    tl.fromTo("#mrt-wrap", {x: 1080}, {x: 0, duration: 0.2, ease: "power2.out"}, 0.0);
+    tl.to("#mrt-ring path:nth-of-type(1)", {strokeDashoffset: 0, duration: 0.5, ease: "power2.out"}, 0.15);
+    tl.fromTo("#mrt-ring rect", {x: -600}, {x: 0, duration: 0.45, ease: "power3.out"}, 0.3);
+    tl.fromTo("#mrt-sweep", {rotation: 0, svgOrigin: "475 560"}, {rotation: 720, duration: 3.6, ease: "none"}, 0.2);
+    tl.fromTo("#mrt-cam", {scale: 1, transformOrigin: "475px 760px"}, {scale: 1.04, duration: 3.9, ease: "sine.inOut"}, 0);
+    // 17,75 s Jahreszahl zählt hoch 2000 -> 2015 (15 Frames)
+    tl.fromTo("#mrt-year", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.2, ease: "power3.out"}, 1.15);
+    const yr = {v: 2000}; const yrEl = document.querySelector("#mrt-year");
+    tl.fromTo(yr, {v: 2000}, {v: 2015, duration: 0.5, ease: "power1.out", onUpdate: () => { yrEl.textContent = String(Math.round(yr.v)); }}, 1.2);
+    tl.fromTo("#mrt-year", {scale: 1}, {scale: 1.05, transformOrigin: "50% 50%", duration: 0.12, yoyo: true, repeat: 1}, 1.7);
+    // Filmstreifen: leer -> Blase -> Blase bleibt
+    tl.fromTo("#mrt-strip", {opacity: 0, x: 300}, {opacity: 1, x: 0, duration: 0.3, ease: "power3.out"}, 1.85);
+    tl.fromTo("#mrt-f0", {opacity: 0, scale: 0.7, transformOrigin: "50% 50%"}, {opacity: 1, scale: 1, duration: 0.25, ease: "back.out(1.2)"}, 2.0);
+    tl.fromTo("#mrt-f1", {opacity: 0, scale: 0.7, transformOrigin: "50% 50%"}, {opacity: 1, scale: 1, duration: 0.25, ease: "back.out(1.2)"}, 2.35);
+    tl.fromTo("#mrt-f2", {opacity: 0, scale: 0.7, transformOrigin: "50% 50%"}, {opacity: 1, scale: 1, duration: 0.25, ease: "back.out(1.2)"}, 2.7);
+
+    tl.set({}, {}, 3.9);
+    window.__timelines["mrt"] = tl;
+  </script>
+</template>
