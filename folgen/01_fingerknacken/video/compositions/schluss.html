@@ -42,6 +42,9 @@ svg { position: absolute; left: 0; top: 0; overflow: visible; }
     tl.fromTo(".schluss-hand", {scale: 1.0, transformOrigin: "50% 50%"}, {scale: 1.012, duration: 0.7, ease: "sine.inOut", yoyo: true, repeat: 1}, 0.2);
     // Zeigefinger beginnt sich zu biegen -> endet in der Pose von Frame 1
     tl.fromTo(".schluss-idx", {scaleY: 1.0, transformOrigin: "50% 90%"}, {scaleY: 0.97, duration: 0.8, ease: "sine.in"}, 1.4);
+    // Daumen holt Schwung (sichtbar), landet exakt in Pose von Frame 1 (rotation 0)
+    tl.fromTo(".schluss-thumb", {rotation: 0, transformOrigin: "50% 100%"}, {rotation: -14, duration: 0.55, ease: "sine.inOut"}, 1.0);
+    tl.to(".schluss-thumb", {rotation: 0, duration: 0.6, ease: "sine.in"}, 1.58);
 
     tl.set({}, {}, 2.2);
     window.__timelines["schluss"] = tl;

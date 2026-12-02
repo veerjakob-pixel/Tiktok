@@ -41,18 +41,19 @@ svg { position: absolute; left: 0; top: 0; overflow: visible; }
       </svg>
     </div>
     <svg width="1080" height="1920" viewBox="0 0 1080 1920">
-      <g transform="translate(765,610) rotate(-32)"><g id="hook-bone" opacity="0">
+      <g transform="translate(735,610) rotate(-32)"><g id="hook-bone" opacity="0">
         <path d="M-100,-16 L100,-16 A30,30 0 1 1 112,-40 A30,30 0 1 1 132,0 A30,30 0 1 1 112,40 A30,30 0 1 1 100,16 L-100,16 A30,30 0 1 1 -112,40 A30,30 0 1 1 -132,0 A30,30 0 1 1 -112,-40 A30,30 0 1 1 -100,-16 Z" fill="#FFFFFF" stroke="#1A1D33" stroke-width="7" stroke-linejoin="round"/>
         <path d="M-6,-24 L8,-6 L-8,6 L6,24" fill="none" stroke="#1A1D33" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
       </g></g>
       <g id="hook-x" stroke="#FF4F2E" stroke-width="22" stroke-linecap="round" fill="none">
-        <path id="hook-x1" d="M650,500 L880,720" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1"/>
-        <path id="hook-x2" d="M880,500 L650,720" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1"/>
+        <path id="hook-x1" d="M625,500 L845,720" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1"/>
+        <path id="hook-x2" d="M845,500 L625,720" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1"/>
       </g>
       <g id="hook-loupe" opacity="0" fill="none" stroke="#1A1D33">
         <circle cx="475" cy="800" r="150" stroke-width="12"/>
         <line x1="582" y1="907" x2="700" y2="1025" stroke-width="30" stroke-linecap="round"/>
       </g>
+      <text id="hook-knack" x="300" y="560" text-anchor="middle" class="bric" font-size="96" fill="#FFC83D" stroke="#1A1D33" stroke-width="12" paint-order="stroke" opacity="0">KNACK!</text>
       <text id="hook-q" x="740" y="560" class="bric" font-size="190" fill="#1A1D33" opacity="0" text-anchor="middle">?</text>
     </svg>
   </div>
@@ -67,6 +68,8 @@ svg { position: absolute; left: 0; top: 0; overflow: visible; }
     tl.to(".hook-idx", {scaleY: 0.7, duration: 0.2, ease: "power2.out"}, 0.63);
     tl.fromTo("#hook-crack", {opacity: 0, scale: 0.3, transformOrigin: "100% 50%"}, {opacity: 1, scale: 1, duration: 0.12, ease: "power3.out"}, 0.58);
     tl.to("#hook-crack", {opacity: 0, duration: 0.2}, 1.6);
+    tl.fromTo("#hook-knack", {opacity: 0, scale: 0.4, rotation: -14, transformOrigin: "50% 50%"}, {opacity: 1, scale: 1, rotation: -8, duration: 0.18, ease: "back.out(1.2)"}, 0.58);
+    tl.to("#hook-knack", {opacity: 0, scale: 0.85, duration: 0.2, ease: "power2.in"}, 1.75);
     tl.fromTo("#hook-cam", {x: 0}, {x: 9, duration: 0.033, ease: "none"}, 0.58);
     tl.to("#hook-cam", {x: 0, duration: 0.033, ease: "none"}, 0.613);
     // 0,95 s Knochen mit Riss -> 1,25 s Koralle-X ("bricht nichts")

@@ -135,18 +135,19 @@ files["hook"] = scene("hook", 4.45, f'''
       </svg>
     </div>
     <svg width="1080" height="1920" viewBox="0 0 1080 1920">
-      <g transform="translate(765,610) rotate(-32)"><g id="hook-bone" opacity="0">
+      <g transform="translate(735,610) rotate(-32)"><g id="hook-bone" opacity="0">
         <path d="M-100,-16 L100,-16 A30,30 0 1 1 112,-40 A30,30 0 1 1 132,0 A30,30 0 1 1 112,40 A30,30 0 1 1 100,16 L-100,16 A30,30 0 1 1 -112,40 A30,30 0 1 1 -132,0 A30,30 0 1 1 -112,-40 A30,30 0 1 1 -100,-16 Z" fill="{WHITE}" stroke="{INK}" stroke-width="7" stroke-linejoin="round"/>
         <path d="M-6,-24 L8,-6 L-8,6 L6,24" fill="none" stroke="{INK}" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
       </g></g>
       <g id="hook-x" stroke="{CORAL}" stroke-width="22" stroke-linecap="round" fill="none">
-        <path id="hook-x1" d="M650,500 L880,720" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1"/>
-        <path id="hook-x2" d="M880,500 L650,720" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1"/>
+        <path id="hook-x1" d="M625,500 L845,720" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1"/>
+        <path id="hook-x2" d="M845,500 L625,720" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1"/>
       </g>
       <g id="hook-loupe" opacity="0" fill="none" stroke="{INK}">
         <circle cx="475" cy="800" r="150" stroke-width="12"/>
         <line x1="582" y1="907" x2="700" y2="1025" stroke-width="30" stroke-linecap="round"/>
       </g>
+      <text id="hook-knack" x="300" y="560" text-anchor="middle" class="bric" font-size="96" fill="{YELLOW}" stroke="{INK}" stroke-width="12" paint-order="stroke" opacity="0">KNACK!</text>
       <text id="hook-q" x="740" y="560" class="bric" font-size="190" fill="{INK}" opacity="0" text-anchor="middle">?</text>
     </svg>''', f'''
     // Frame 1: Zeigefinger biegt sich schon (Bewegung ab Frame 1)
@@ -157,6 +158,8 @@ files["hook"] = scene("hook", 4.45, f'''
     tl.to(".hook-idx", {{scaleY: 0.7, duration: 0.2, ease: "power2.out"}}, 0.63);
     tl.fromTo("#hook-crack", {{opacity: 0, scale: 0.3, transformOrigin: "100% 50%"}}, {{opacity: 1, scale: 1, duration: 0.12, ease: "power3.out"}}, 0.58);
     tl.to("#hook-crack", {{opacity: 0, duration: 0.2}}, 1.6);
+    tl.fromTo("#hook-knack", {{opacity: 0, scale: 0.4, rotation: -14, transformOrigin: "50% 50%"}}, {{opacity: 1, scale: 1, rotation: -8, duration: 0.18, ease: "back.out(1.2)"}}, 0.58);
+    tl.to("#hook-knack", {{opacity: 0, scale: 0.85, duration: 0.2, ease: "power2.in"}}, 1.75);
     tl.fromTo("#hook-cam", {{x: 0}}, {{x: 9, duration: 0.033, ease: "none"}}, 0.58);
     tl.to("#hook-cam", {{x: 0, duration: 0.033, ease: "none"}}, 0.613);
     // 0,95 s Knochen mit Riss -> 1,25 s Koralle-X ("bricht nichts")
@@ -193,6 +196,9 @@ files["innen"] = scene("innen", 6.05, f'''
         <line x1="582" y1="907" x2="700" y2="1025" stroke-width="30" stroke-linecap="round"/></g></svg>
     <div id="innen-night" class="full night">
       <svg width="1080" height="1920" viewBox="0 0 1080 1920">
+        <g id="innen-xray"><g transform="translate(475,800) scale(1.06) translate(-475,-800)">
+          <g transform="translate(475,800) scale({CAM['scale']}) translate(119,40)" class="glow">{hand("innenx", line=GREEN, fill=NIGHT, sw=7)}
+            <circle cx="-119" cy="-40" r="22" fill="{CORAL}"/></g></g></g>
         <g transform="translate({JX},{JY})"><g id="innen-jwrap">{joint("innen", 0.0, True)}</g></g>
         {label("innen-l1", 655, 572, "KNOCHEN", line=(552,560,640,560))}
         {label("innen-l2", 655, 1002, "KNOCHEN", line=(558,990,640,990))}
@@ -216,6 +222,8 @@ files["innen"] = scene("innen", 6.05, f'''
     tl.fromTo("#innen-night", {{clipPath: "inset(0% 0% 100% 0%)"}}, {{clipPath: "inset(0% 0% 0% 0%)", duration: 16/30, ease: "power1.inOut"}}, 0.6);
     tl.fromTo("#innen-bar", {{y: 0, opacity: 1}}, {{y: 1934, duration: 16/30, ease: "power1.inOut"}}, 0.6);
     tl.set("#innen-bar", {{opacity: 0}}, 0.6 + 16/30);
+    // Röntgen-Hand (gleiche Lage wie die Papier-Hand) blendet aus, sobald der Querschnitt groß wird
+    tl.to("#innen-xray", {{opacity: 0, duration: 0.25, ease: "power2.in"}}, 1.2);
     // Rein-Zoom auf den Querschnitt
     tl.to("#innen-jwrap", {{scale: 1, y: 0, duration: 0.4, ease: "expo.out"}}, 1.2);
     // 6,1 s Knochen-Labels
@@ -246,7 +254,7 @@ files["zug"] = scene("zug", 3.6, f'''
         <g transform="translate({ZX},{ZY}) scale(0.9)">{joint("zug", 0.8)}</g>
         {arrow("zug-a1", ZX, 450, ZX, 300)}
         {arrow("zug-a2", ZX, 1040, ZX, 1150)}
-        <g transform="translate(790,700)"><g id="zug-gauge" opacity="0">
+        <g transform="translate(745,700) scale(1.35)"><g id="zug-gauge" opacity="0">
           <circle r="88" fill="{NIGHT}" stroke="{WHITE}" stroke-width="8"/>
           <g stroke="{WHITE}" stroke-width="5" stroke-linecap="round">
             <line x1="0" y1="-70" x2="0" y2="-56"/><line x1="49" y1="-49" x2="40" y2="-40"/><line x1="70" y1="0" x2="56" y2="0"/>
@@ -254,7 +262,7 @@ files["zug"] = scene("zug", 3.6, f'''
           <g id="zug-needle"><circle r="62" fill="none" stroke="none"/><line x1="0" y1="0" x2="0" y2="-62" stroke="{GREEN}" stroke-width="9" stroke-linecap="round"/></g>
           <circle r="11" fill="{GREEN}"/>
         </g></g>
-        <text id="zug-druck" x="790" y="860" text-anchor="middle" class="mono" font-size="44" fill="{YELLOW}" opacity="0">DRUCK ↓</text>
+        <text id="zug-druck" x="745" y="895" text-anchor="middle" class="mono" font-size="54" fill="{YELLOW}" opacity="0">DRUCK ↓</text>
       </svg>
     </div>''', f'''
     {wipe_in("zug-wrap")}
@@ -365,7 +373,8 @@ files["streit"] = scene("streit", 2.5, f'''
       <g class="glow">{stub(250,700)}{stub(700,700)}</g>
       <circle id="streit-b1" cx="250" cy="700" r="60" fill="{CORAL}" opacity="0"/>
       <g transform="translate(700,700)"><g id="streit-b2" opacity="0">
-        <circle r="58" fill="{CORAL}"/></g></g>
+        <path d="M-50,0 A50,50 0 0 0 50,0 Q50,-34 30,-42 Q0,-6 -30,-42 Q-50,-34 -50,0 Z" fill="{CORAL}"/>
+        <circle cx="-62" cy="-48" r="9" fill="{CORAL}"/><circle cx="64" cy="-52" r="7" fill="{CORAL}"/><circle cx="4" cy="-62" r="6" fill="{CORAL}"/></g></g>
       {label("streit-l1", 250, 990, "ENTSTEHEN", anchor="middle", size=36)}
       {label("streit-l2", 700, 990, "ZERFALLEN", anchor="middle", size=36)}
       <text id="streit-q" x="475" y="780" text-anchor="middle" class="bric" font-size="230" fill="{WHITE}" opacity="0">?</text>
@@ -373,7 +382,7 @@ files["streit"] = scene("streit", 2.5, f'''
     tl.fromTo("#streit-b1", {{opacity: 1, scale: 0, transformOrigin: "50% 50%"}}, {{scale: 1.05, duration: 0.35, ease: "back.out(1.2)"}}, 0.05);
     tl.to("#streit-b1", {{scale: 1, duration: 0.15}}, 0.4);
     {lab_in("streit-l1", 0.2)}
-    tl.fromTo("#streit-b2", {{opacity: 1, scaleY: 1.1, scaleX: 0.95, transformOrigin: "50% 50%"}}, {{scaleY: 0.6, scaleX: 1.15, duration: 0.3, ease: "power2.in", yoyo: true, repeat: 3}}, 0.35);
+    tl.fromTo("#streit-b2", {{opacity: 1, scaleY: 1.1, scaleX: 0.95, transformOrigin: "50% 50%"}}, {{scaleY: 0.75, scaleX: 1.1, duration: 0.3, ease: "power2.in", yoyo: true, repeat: 4}}, 0.35);
     {lab_in("streit-l2", 0.5)}
     tl.fromTo("#streit-q", {{opacity: 0, scale: 0.4, rotation: 0, transformOrigin: "50% 75%"}}, {{opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.2)"}}, 0.75);
     tl.fromTo("#streit-q", {{rotation: -12}}, {{rotation: 12, duration: 0.35, ease: "sine.inOut", yoyo: true, repeat: 4}}, 0.8);
@@ -508,6 +517,9 @@ files["schluss"] = scene("schluss", 2.2, f'''
     tl.fromTo(".schluss-hand", {{scale: 1.0, transformOrigin: "50% 50%"}}, {{scale: 1.012, duration: 0.7, ease: "sine.inOut", yoyo: true, repeat: 1}}, 0.2);
     // Zeigefinger beginnt sich zu biegen -> endet in der Pose von Frame 1
     tl.fromTo(".schluss-idx", {{scaleY: 1.0, transformOrigin: "50% 90%"}}, {{scaleY: 0.97, duration: 0.8, ease: "sine.in"}}, 1.4);
+    // Daumen holt Schwung (sichtbar), landet exakt in Pose von Frame 1 (rotation 0)
+    tl.fromTo(".schluss-thumb", {{rotation: 0, transformOrigin: "50% 100%"}}, {{rotation: -14, duration: 0.55, ease: "sine.inOut"}}, 1.0);
+    tl.to(".schluss-thumb", {{rotation: 0, duration: 0.6, ease: "sine.in"}}, 1.58);
 ''')
 
 for k, v in files.items():

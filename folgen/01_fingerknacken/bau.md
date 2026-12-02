@@ -50,8 +50,8 @@ ffmpeg -y $inputs -filter_complex "${filt}${mix}amix=inputs=$i:normalize=0,apad=
 Vorschau im Browser: `cd video && node ~/.claude/skills/hyperframes/scripts/plugin-cli.mjs preview --background`.
 
 ## Bekannte Abweichungen / offen
-- Scan-Balken fährt nach Bibel 7.6 von oben nach unten; dadurch ist im Scan-Moment **oben** schon Nacht, unten noch Papier
-  (Bibel 9 beschreibt es umgekehrt). Thumbnail-Kandidat: ca. 5,2 s.
+- Scan-Balken fährt nach Bibel 7.6 von oben nach unten; im Scan-Moment ist **oben** innen, unten Papier – Bibel 9 ist
+  seit 02.12.2026 daran angepasst. Thumbnail: `thumbnail.jpg` = Frame bei 5,27 s. Prüfbericht: `pruefung.md`.
 - `hyperframes check` warnt bei einigen Labels/Untertiteln „outside_safe_zone“ – HyperFrames rechnet strenger
   (y 288–1248, rechts ab y 840 nur bis x 780). Gebaut ist nach Bibel (x 60–890, y 250–1470, Untertitel-Grundlinie ~1280).
 - Keine Musik; Mini-Wasserzeichen weggelassen (Kanalname noch offen).

@@ -224,7 +224,7 @@ Alle drei können ä, ö, ü, ß. Schriften **lokal** in den Projektordner legen
 | Rein-Bewegung | Ease-out, z. B. `cubic-bezier(0.22, 1, 0.36, 1)`, **8–12 Frames** |
 | Raus-Bewegung | Ease-in, **6–8 Frames** (raus geht schneller als rein) |
 | Überschwingen | Max. 5 % (kleiner „Federn“-Effekt), nur bei wichtigen Objekten |
-| Scan-Balken | **14–18 Frames** von oben nach unten, Scan-Grün mit Glow |
+| Scan-Balken | **14–18 Frames** von oben nach unten, Scan-Grün mit Glow (gilt immer; Thumbnail-Bild siehe Abschnitt 9) |
 | Kamera | Nur 2D: Zoom (scale) und Verschieben (translate). Keine 3D-Drehungen, kein Wackeln. |
 | Fokus | Immer bewegt sich **ein** Hauptding. Rest steht oder bewegt sich nur leicht (Atmen, 1–2 % Skalierung). |
 | Übergänge | Schnitt, Wisch in Bewegungsrichtung oder Scan. Keine Überblendungen über 6 Frames, keine Effekt-Übergänge (Würfel, Sterne). |
@@ -273,7 +273,8 @@ Aus der Analyse (2.5): kurz (ca. 6 Wörter), „Wie/Warum …“ oder „Der/Die
 
 Bei Shorts sieht man das Thumbnail im Feed kaum; wichtig ist das **erste Bild** (analyse.md, 2.6). Darum:
 - **Das erste Frame muss als Thumbnail funktionieren.**
-- Als Thumbnail ein Standbild aus dem Video wählen (in der App), bevorzugt den **Moment mitten im Scan**: obere Hälfte noch Papier-Ansicht, untere Hälfte schon grüne Innenansicht. Das ist unser wiedererkennbares Bild.
+- Als Thumbnail ein Standbild aus dem Video wählen (in der App), bevorzugt den **Moment mitten im Scan**: obere Hälfte schon grüne Innenansicht auf Scan-Nacht, untere Hälfte noch Papier-Ansicht, der Scan-Balken etwa auf Höhe y 1000–1200. Das ist unser wiedererkennbares Bild.
+- **Entscheidung 02.12.2026 (Scan-Richtung):** Es gilt 7.6 – der Balken fährt **von oben nach unten**. Darum ist im Scan-Moment **oben** schon innen (Nacht/Grün) und **unten** noch außen (Papier). Grund: Lesen/Scannen von oben nach unten ist die natürliche Blickrichtung, der Effekt ist in Folge 1 so gebaut, und das Thumbnail funktioniert in beiden Richtungen gleich gut. Damit der Moment als Thumbnail trägt, zeigt die Innenseite die **Kontur des gleichen Objekts in Scan-Grün** (nicht nur leere Nacht) und das Koralle-Teil liegt sichtbar knapp über dem Balken.
 - Das wichtige Teil in Koralle groß in der Mitte.
 - Höchstens **1–3 Wörter** Text (der eingebrannte Untertitel reicht).
 - Alles in der sicheren Zone (auch im Profil-Raster wird beschnitten).
@@ -353,5 +354,5 @@ Darum:
 - [ ] Titel nach Formel, 5–8 Wörter, genau ein Emoji.
 - [ ] Beschreibung mit 1–2 Sätzen + Quellen (+ KI-Hinweis, falls KI-Stimme).
 - [ ] Kennzeichnung „synthetisch“ gesetzt, falls nach Abschnitt 11 nötig.
-- [ ] Thumbnail-Frame gewählt (Scan-Moment).
+- [ ] Thumbnail-Frame gewählt (Scan-Moment: oben innen, unten außen, siehe 9).
 - [ ] Folge ist eigenständig, kein Recycling (Abschnitt 12).

@@ -24,7 +24,8 @@ svg { position: absolute; left: 0; top: 0; overflow: visible; }
       <path d="M638,920 L638,790 Q700,762 762,790 L762,920" fill="none" stroke="#B8F135" stroke-width="5" stroke-linejoin="round"/></g>
       <circle id="streit-b1" cx="250" cy="700" r="60" fill="#FF4F2E" opacity="0"/>
       <g transform="translate(700,700)"><g id="streit-b2" opacity="0">
-        <circle r="58" fill="#FF4F2E"/></g></g>
+        <path d="M-50,0 A50,50 0 0 0 50,0 Q50,-34 30,-42 Q0,-6 -30,-42 Q-50,-34 -50,0 Z" fill="#FF4F2E"/>
+        <circle cx="-62" cy="-48" r="9" fill="#FF4F2E"/><circle cx="64" cy="-52" r="7" fill="#FF4F2E"/><circle cx="4" cy="-62" r="6" fill="#FF4F2E"/></g></g>
       <g id="streit-l1" opacity="0"><text x="250" y="990" text-anchor="middle" class="mono" font-size="36" fill="#FFFFFF">ENTSTEHEN</text></g>
       <g id="streit-l2" opacity="0"><text x="700" y="990" text-anchor="middle" class="mono" font-size="36" fill="#FFFFFF">ZERFALLEN</text></g>
       <text id="streit-q" x="475" y="780" text-anchor="middle" class="bric" font-size="230" fill="#FFFFFF" opacity="0">?</text>
@@ -36,7 +37,7 @@ svg { position: absolute; left: 0; top: 0; overflow: visible; }
     tl.fromTo("#streit-b1", {opacity: 1, scale: 0, transformOrigin: "50% 50%"}, {scale: 1.05, duration: 0.35, ease: "back.out(1.2)"}, 0.05);
     tl.to("#streit-b1", {scale: 1, duration: 0.15}, 0.4);
     tl.fromTo("#streit-l1", {opacity: 0, x: -14}, {opacity: 1, x: 0, duration: 0.3, ease: "power3.out"}, 0.2);
-    tl.fromTo("#streit-b2", {opacity: 1, scaleY: 1.1, scaleX: 0.95, transformOrigin: "50% 50%"}, {scaleY: 0.6, scaleX: 1.15, duration: 0.3, ease: "power2.in", yoyo: true, repeat: 3}, 0.35);
+    tl.fromTo("#streit-b2", {opacity: 1, scaleY: 1.1, scaleX: 0.95, transformOrigin: "50% 50%"}, {scaleY: 0.75, scaleX: 1.1, duration: 0.3, ease: "power2.in", yoyo: true, repeat: 4}, 0.35);
     tl.fromTo("#streit-l2", {opacity: 0, x: -14}, {opacity: 1, x: 0, duration: 0.3, ease: "power3.out"}, 0.5);
     tl.fromTo("#streit-q", {opacity: 0, scale: 0.4, rotation: 0, transformOrigin: "50% 75%"}, {opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.2)"}, 0.75);
     tl.fromTo("#streit-q", {rotation: -12}, {rotation: 12, duration: 0.35, ease: "sine.inOut", yoyo: true, repeat: 4}, 0.8);
