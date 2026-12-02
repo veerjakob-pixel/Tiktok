@@ -1,0 +1,349 @@
+{
+ "sceneSeconds": [
+  5.666,
+  7.242,
+  6.614,
+  4.06,
+  5.74,
+  6.925,
+  7.868
+ ],
+ "wordStarts": [
+  [
+   0.04,
+   0.773,
+   0.945,
+   1.096,
+   1.721,
+   1.947,
+   2.91,
+   3.176,
+   3.396,
+   3.674,
+   4.53,
+   4.889
+  ],
+  [
+   5.706,
+   5.886,
+   6.257,
+   6.479,
+   6.723,
+   6.829,
+   7.125,
+   7.443,
+   7.782,
+   8.089,
+   8.269,
+   8.354,
+   9.161,
+   9.48,
+   10.15,
+   11.139,
+   11.468,
+   12.105
+  ],
+  [
+   12.948,
+   13.16,
+   13.751,
+   13.83,
+   14.131,
+   15.846,
+   16.026,
+   16.376,
+   16.736,
+   17.075,
+   17.265,
+   17.382,
+   17.583,
+   17.827,
+   18.187,
+   18.335,
+   18.505,
+   18.801
+  ],
+  [
+   19.562,
+   19.76,
+   20.385,
+   20.687,
+   20.77,
+   20.989,
+   21.176,
+   21.666,
+   22.639,
+   22.805
+  ],
+  [
+   23.622,
+   25.026,
+   25.223,
+   25.87,
+   26.001,
+   26.837,
+   27.035,
+   27.368,
+   27.649,
+   27.878,
+   28.16,
+   28.441
+  ],
+  [
+   29.362,
+   29.622,
+   29.82,
+   29.893,
+   30.206,
+   30.539,
+   30.81,
+   30.966,
+   31.466,
+   32.172,
+   32.808,
+   33.349,
+   33.506,
+   33.87,
+   33.943,
+   34.037,
+   34.668,
+   34.981,
+   35.366,
+   35.585
+  ],
+  [
+   36.287,
+   36.615,
+   36.891,
+   37.653,
+   37.833,
+   37.971,
+   38.564,
+   38.628,
+   38.999,
+   39.189,
+   39.995,
+   40.479,
+   40.833,
+   41.01,
+   41.151,
+   41.934,
+   42.343,
+   42.548,
+   42.764,
+   43.022
+  ]
+ ],
+ "speakers": [
+  [
+   "lena",
+   "lena",
+   "lena",
+   "lena",
+   "lena",
+   "lena",
+   "lena",
+   "lena",
+   "lena",
+   "lena",
+   "lena",
+   "lena"
+  ],
+  [
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian"
+  ],
+  [
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian"
+  ],
+  [
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian"
+  ],
+  [
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian"
+  ],
+  [
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian",
+   "florian"
+  ],
+  [
+   "lena",
+   "lena",
+   "lena",
+   "lena",
+   "lena",
+   "lena",
+   "lena",
+   "lena",
+   "lena",
+   "lena",
+   "lena",
+   "lena",
+   "lena",
+   "lena",
+   "lena",
+   "lena",
+   "lena",
+   "lena",
+   "lena",
+   "lena"
+  ]
+ ],
+ "lines": [
+  [
+   {
+    "who": "lena",
+    "start": 0.0,
+    "end": 2.72
+   },
+   {
+    "who": "lena",
+    "start": 2.87,
+    "end": 5.486
+   }
+  ],
+  [
+   {
+    "who": "florian",
+    "start": 5.666,
+    "end": 9.021
+   },
+   {
+    "who": "florian",
+    "start": 9.121,
+    "end": 12.728
+   }
+  ],
+  [
+   {
+    "who": "florian",
+    "start": 12.908,
+    "end": 15.706
+   },
+   {
+    "who": "florian",
+    "start": 15.806,
+    "end": 19.342
+   }
+  ],
+  [
+   {
+    "who": "florian",
+    "start": 19.522,
+    "end": 23.402
+   }
+  ],
+  [
+   {
+    "who": "florian",
+    "start": 23.582,
+    "end": 26.697
+   },
+   {
+    "who": "florian",
+    "start": 26.797,
+    "end": 29.142
+   }
+  ],
+  [
+   {
+    "who": "florian",
+    "start": 29.322,
+    "end": 32.052
+   },
+   {
+    "who": "florian",
+    "start": 32.132,
+    "end": 36.067
+   }
+  ],
+  [
+   {
+    "who": "lena",
+    "start": 36.247,
+    "end": 39.835
+   },
+   {
+    "who": "lena",
+    "start": 39.955,
+    "end": 41.744
+   },
+   {
+    "who": "lena",
+    "start": 41.894,
+    "end": 43.935
+   }
+  ]
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "voices": {
+  "florian": {
+   "voice": "de-DE-FlorianMultilingualNeural",
+   "rate": "+16%",
+   "pitch": "+0Hz"
+  },
+  "lena": {
+   "voice": "de-DE-SeraphinaMultilingualNeural",
+   "rate": "+14%",
+   "pitch": "+0Hz"
+  }
+ },
+ "gap": 0.1,
+ "scenePause": 0.18,
+ "scenes": [
+  {
+   "lines": [
+    {
+     "who": "lena",
+     "display": "Coca-Cola hat den Weihnachtsmann nicht erfunden.",
+     "spoken": "Coca-Cola hat den Weihnachtsmann nicht erfunden.",
+     "tail": 0.18,
+     "rate": "+16%",
+     "pause": 0.15
+    },
+    {
+     "who": "lena",
+     "display": "Er ist über 1600 Jahre alt.",
+     "spoken": "Er ist über sechzehnhundert Jahre alt.",
+     "tail": 0.18,
+     "rate": "+8%",
+     "pitch": "-3Hz"
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "who": "florian",
+     "display": "Der Legende nach wirft ein Bischof nachts heimlich Gold durch ein Fenster.",
+     "spoken": "Der Legende nach wirft ein Bischof nachts heimlich Gold durch ein Fenster.",
+     "tail": 0.18,
+     "rate": "+18%",
+     "pause": 0.1
+    },
+    {
+     "who": "florian",
+     "display": "Sein Name: Nikolaus. Sein Mantel: rot.",
+     "spoken": "Sein Name: Nikolaus. Sein Mantel: rot.",
+     "tail": 0.18,
+     "rate": "+10%",
+     "pitch": "-2Hz"
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "who": "florian",
+     "display": "New York, im Jahr 1863.",
+     "spoken": "New York, im Jahr achtzehnhundertdreiundsechzig.",
+     "tail": 0.18,
+     "rate": "+12%",
+     "pause": 0.1
+    },
+    {
+     "who": "florian",
+     "display": "Der Zeichner Thomas Nast gibt ihm einen dicken Bauch und einen weißen Bart.",
+     "spoken": "Der Zeichner Thomas Nahst gibt ihm einen dicken Bauch und einen weißen Bahrt.",
+     "tail": 0.18,
+     "rate": "+18%"
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "who": "florian",
+     "display": "Um 1900 lächelt er schon von unzähligen Postkarten. In Rot.",
+     "spoken": "Um neunzehnhundert lächelt er schon von unzähligen Postkarten. In Rot.",
+     "tail": 0.18,
+     "rate": "+20%"
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "who": "florian",
+     "display": "1931 hat Coca-Cola ein Problem:",
+     "spoken": "Neunzehnhunderteinunddreißig hat Koka-Kola ein Problem:",
+     "tail": 0.18,
+     "rate": "+14%",
+     "pitch": "-2Hz",
+     "pause": 0.1
+    },
+    {
+     "who": "florian",
+     "display": "Im Winter kauft kaum jemand kalte Getränke.",
+     "spoken": "Im Winter kauft kaum jemand kalte Getränke.",
+     "tail": 0.18,
+     "rate": "+20%"
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "who": "florian",
+     "display": "Also lässt die Firma jedes Jahr einen Weihnachtsmann malen.",
+     "spoken": "Also lässt die Firma jedes Jahr einen Weihnachtsmann malen.",
+     "tail": 0.18,
+     "rate": "+20%",
+     "pause": 0.08
+    },
+    {
+     "who": "florian",
+     "display": "Fröhlich, rund, mit Cola in der Hand. Über 30 Jahre lang.",
+     "spoken": "Fröhlich, rund, mit Kola in der Hand. Über dreißig Jahre lang.",
+     "tail": 0.18,
+     "rate": "+20%"
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "who": "lena",
+     "display": "So oft gezeigt, bis wir dachten, er gehört zur Marke.",
+     "spoken": "So oft gezeigt, bis wir dachten, er gehört zur Marke.",
+     "tail": 0.18,
+     "rate": "+18%",
+     "pause": 0.12
+    },
+    {
+     "who": "lena",
+     "display": "Genau das ist der Trick.",
+     "spoken": "Genau das ist der Trick.",
+     "tail": 0.18,
+     "rate": "+6%",
+     "pitch": "-3Hz",
+     "pause": 0.15
+    },
+    {
+     "who": "lena",
+     "display": "Folg mir für mehr Werbelügen.",
+     "spoken": "Folg mir für mehr Werbelügen.",
+     "tail": 0.18,
+     "rate": "+16%"
+    }
+   ]
+  }
+ ]
+}
